@@ -1,0 +1,16 @@
+{
+  "folders": [
+	{
+		"path": "."
+	},
+	{
+		"path": "../ejercicio repaso"
+	},
+	{
+		"path": "../ejercicios css box model"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "ejercicios css box model"
+  }
+}
